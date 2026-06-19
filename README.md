@@ -51,7 +51,7 @@ Without clear segmentation, marketing budgets get spread thin across all demogra
 
 ## 📸 Dashboard Preview
 
-<img width="1158" height="638" alt="Bike Sales Excel Dashboard" src="https://github.com/user-attachments/assets/1bf6bad3-1d77-4946-9812-aa15fd14e5a3" />
+![Bike Sales Excel Dashboard](./Screenshot%202026-06-05%20112152.png)
 
 ---
 
