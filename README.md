@@ -5,6 +5,10 @@
 **Year:** 2025  
 **Author:** [Jai Kiran R](https://linkedin.com/in/jaikiran-analyst)
 
+📂 **Files in this repo:**
+- [`Bike_CompleteDashboard.xlsx`](./Bike_CompleteDashboard.xlsx) — ⬇️ Download & open the full interactive dashboard
+- [`Screenshot 2026-06-05 112152.png`](./Screenshot%202026-06-05%20112152.png) — Dashboard preview
+
 ---
 
 ## 📌 Project Overview
